@@ -12,7 +12,7 @@ I built this project to understand more about how transformer-based language  mo
 - Multi-head causal self-attention
 - Feed-forward neural networks
 - Residual connections and layer normalization
-- autoregressive text generation
+- Autoregressive text generation
 
 ## Model Configuration
 | Parameter | Value |
@@ -165,7 +165,7 @@ I also experimented with different learning rates and dropout to observe their e
 
 ## Acknowledgments
 
-Based on Andrej Karpathy's *Let's Build GPT: from scratch, in code, spelled out* tutorial and the nanoGPT implementation.
+Based on Andrej Karpathy's [Let's Build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY) tutorial and the nanoGPT implementation.
 
 This is an educational implementation, not a production-ready language model.
 
